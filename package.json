@@ -1,0 +1,10 @@
+{
+  "name": "com.batta.claude",
+  "version": "0.1.0",
+  "displayName": "Claude for Unity",
+  "description": "Chat with Claude inside the Unity Editor using your Claude subscription, through the Claude Code CLI.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}
